@@ -1,4 +1,4 @@
-ubuntu-22.04name: CI Build
+name: CI Build
 
 on:
   push:
